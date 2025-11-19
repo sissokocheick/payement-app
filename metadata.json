@@ -1,0 +1,7 @@
+{
+  "name": " Lumina Pay",
+  "description": "Une application de paiement mobile moderne et intelligente avec assistant financier intégré alimenté par Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
